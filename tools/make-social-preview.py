@@ -56,18 +56,10 @@ for i in range(60, 0, -2):
 img = Image.alpha_composite(img, glow.filter(ImageFilter.GaussianBlur(24)))
 d = ImageDraw.Draw(img)
 
-# marca: quadrado com pulso em gradiente
-bx, by, bs = 92, 86, 132
-d.rounded_rectangle((bx, by, bx + bs, by + bs), radius=28, fill=(26, 27, 31), outline=(44, 46, 52), width=3)
-pts = [(bx + 22, by + 78), (bx + 44, by + 78), (bx + 56, by + 50), (bx + 70, by + 92),
-       (bx + 84, by + 36), (bx + 95, by + 78), (bx + 110, by + 78)]
-red, orange, warm = (229, 72, 77), (255, 138, 92), (255, 194, 77)
-for i in range(len(pts) - 1):
-    t = i / (len(pts) - 2)
-    c = tuple(int(red[k] + (orange[k] - red[k]) * min(1, t * 2)) for k in range(3)) if t < 0.5 \
-        else tuple(int(orange[k] + (warm[k] - orange[k]) * (t - 0.5) * 2) for k in range(3))
-    d.line([pts[i], pts[i + 1]], fill=c, width=8, joint="curve")
-d.ellipse((bx + 79, by + 31, bx + 95, by + 47), fill=warm)
+# marca: icone da Fand-labs (assets/avatar.png, gerado de assets/logo.svg)
+mark = Image.open(ROOT / "assets" / "avatar.png").convert("RGBA").resize((200, 200), Image.LANCZOS)
+img.alpha_composite(mark, (88, 72))
+d = ImageDraw.Draw(img)
 
 f_title = font("seguib.ttf", 84)
 f_sub = font("segoeui.ttf", 30)
@@ -78,7 +70,7 @@ accent = (255, 138, 92, 255)
 
 d.text((88, 264), "Fand-labs", font=f_title, fill=white)
 d.text((92, 388), "Independent open-source software lab", font=f_sub, fill=gray)
-d.text((92, 446), "RedCore  ·  VeloCopy  ·  Windows tools  ·  MIT", font=f_meta, fill=accent)
+d.text((92, 446), "RedCore  ·  VeloCopy  ·  PowerControl  ·  Net Speed Monitor", font=f_meta, fill=accent)
 d.text((92, 512), "github.com/Fand-labs", font=f_meta, fill=gray)
 
 img.alpha_composite(hgradient_bar(W, 6).convert("RGBA"), (0, H - 6))

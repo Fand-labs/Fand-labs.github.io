@@ -137,18 +137,80 @@
         "publisher": { "@id": "https://fand-labs.github.io/#organization" },
         "inLanguage": "pt-BR"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
+                {
+            "@type": "ItemList",
+            "name": "Projetos open source da Fand-labs",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "RedCore",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Windows 10, Windows 11",
+                  "url": "https://github.com/Fand-labs/RedCore",
+                  "downloadUrl": "https://github.com/Fand-labs/RedCore/releases/latest",
+                  "description": "Monitor de hardware AMD para Windows: frequência real por núcleo do Ryzen, temperaturas de hotspot e memória da GPU Radeon, RPM de ventoinhas e detalhes da RAM.",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "VeloCopy",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Windows 10, Windows 11",
+                  "url": "https://github.com/Fand-labs/VeloCopy",
+                  "downloadUrl": "https://github.com/Fand-labs/VeloCopy/releases/latest",
+                  "description": "Utilitário de cópia e transferência de arquivos para Windows: I/O direto sem cache do sistema, transferências paralelas SSD para HDD, fila de cópia, menu de contexto do Explorer, verificação opcional por xxHash64 e modo de linha de comando.",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "PowerControl",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Windows 10, Windows 11",
+                  "url": "https://github.com/Fand-labs/PowerControl",
+                  "downloadUrl": "https://github.com/Fand-labs/PowerControl/releases/latest",
+                  "description": "Utilitário de bandeja para Windows que alterna entre modos de energia mínimo e máximo desempenho da CPU e restaura o plano de energia original ao sair.",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "SoftwareApplication",
+                  "name": "Net Speed Monitor",
+                  "applicationCategory": "UtilitiesApplication",
+                  "operatingSystem": "Windows 10, Windows 11",
+                  "url": "https://github.com/Fand-labs/NetSpeedMonitor",
+                  "downloadUrl": "https://github.com/Fand-labs/NetSpeedMonitor/releases/latest",
+                  "description": "Utilitário para Windows que mostra a velocidade de rede em tempo real em um overlay e na bandeja do sistema, com seleção de interface e opção de auto-início.",
+                  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+                }
+              }
+            ]
+          },
           {
-            "@type": "Question",
-            "name": "O que é a Fand-labs?",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "O que é a Fand-labs?",
             "acceptedAnswer": { "@type": "Answer", "text": "A Fand-labs é um laboratório independente de software open source. Ela cria aplicativos desktop práticos, utilitários para Windows, ferramentas de monitoramento de hardware e recursos para desenvolvedores. Todos os projetos são software livre sob licença MIT." }
           },
           {
             "@type": "Question",
             "name": "Quais projetos a Fand-labs mantém?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Os projetos públicos atuais são o RedCore, monitor de hardware AMD para Windows (CPUs Ryzen e GPUs Radeon), e o VeloCopy, utilitário de cópia e movimentação rápida de arquivos para Windows. Ambos são escritos em C# para .NET 10 e publicados no GitHub com código-fonte e releases." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Os projetos públicos atuais são o RedCore, monitor de hardware AMD para Windows (CPUs Ryzen e GPUs Radeon); o VeloCopy, utilitário de cópia e movimentação rápida de arquivos; o PowerControl, alternador de modos de energia da CPU; e o Net Speed Monitor, overlay de velocidade de rede em tempo real. Todos são open source e publicados no GitHub com código-fonte e releases." }
           },
           {
             "@type": "Question",
@@ -158,7 +220,7 @@
           {
             "@type": "Question",
             "name": "Onde posso baixar os aplicativos?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Cada projeto tem uma página de download e GitHub Releases com versão portátil e instalador em zip: https://fand-labs.github.io/RedCore/ e https://fand-labs.github.io/VeloCopy/." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Todos os downloads ficam no GitHub Releases de cada projeto: https://github.com/Fand-labs/RedCore/releases, https://github.com/Fand-labs/VeloCopy/releases, https://github.com/Fand-labs/PowerControl/releases e https://github.com/Fand-labs/NetSpeedMonitor/releases." }
           }
         ]
       }
@@ -186,18 +248,18 @@
         </div>
       </div>
       <div class="hero-art">
-        <img class="mark" src="../assets/logo.svg" alt="Logotipo da Fand-labs: quadrado grafite com um pulso em gradiente vermelho a amarelo" width="360" height="360">
+        <img class="mark" src="../assets/logo.svg" alt="Logotipo da Fand-labs: quadrado grafite com um monograma F em vermelho, laranja e amarelo e nós conectados" width="360" height="360">
         <p>Independente · Open source · MIT</p>
       </div>
     </header>
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 class="section-title" id="projects-title">Projetos</h2>
-      <p class="section-sub">Ferramentas gratuitas para Windows, desenvolvidas abertamente. Cada projeto tem site próprio, documentação, código-fonte e pacotes de release.</p>
+      <p class="section-sub">Ferramentas gratuitas para Windows, desenvolvidas abertamente. Cada projeto tem documentação no README e publica código-fonte e pacotes de release no GitHub.</p>
       <div class="projects">
-        <article class="project" aria-labelledby="redcore-title">
+        <article class="project" id="redcore" aria-labelledby="redcore-title">
           <div class="project-head">
-            <img src="https://fand-labs.github.io/RedCore/assets/icon.png" alt="" width="44" height="44">
+            <img src="../assets/projects/redcore.png" alt="" width="44" height="44">
             <div>
               <h3 id="redcore-title">RedCore</h3>
               <p class="kind">Monitoramento de hardware AMD para Windows</p>
@@ -208,15 +270,14 @@
             <li>Windows 10/11 x64</li><li>C# · .NET 10 · WPF</li><li>Licença MIT</li><li>v2.1.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://fand-labs.github.io/RedCore/pt-BR/">Site do projeto</a>
             <a href="https://github.com/Fand-labs/RedCore/releases/latest">Baixar</a>
             <a href="https://github.com/Fand-labs/RedCore">GitHub</a>
           </div>
         </article>
 
-        <article class="project" aria-labelledby="velocopy-title">
+        <article class="project" id="velocopy" aria-labelledby="velocopy-title">
           <div class="project-head">
-            <img src="https://fand-labs.github.io/VeloCopy/assets/icon.png" alt="" width="44" height="44">
+            <img src="../assets/projects/velocopy.png" alt="" width="44" height="44">
             <div>
               <h3 id="velocopy-title">VeloCopy</h3>
               <p class="kind">Cópia e movimentação de arquivos rápida no Windows</p>
@@ -227,45 +288,44 @@
             <li>Windows 10/11 x64</li><li>C# · .NET 10 · WinForms</li><li>Licença MIT</li><li>v0.2.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://fand-labs.github.io/VeloCopy/pt-BR/">Site do projeto</a>
             <a href="https://github.com/Fand-labs/VeloCopy/releases/latest">Baixar</a>
             <a href="https://github.com/Fand-labs/VeloCopy">GitHub</a>
           </div>
         </article>
 
-        <article class="project" aria-labelledby="powercontrol-title">
+        <article class="project" id="powercontrol" aria-labelledby="powercontrol-title">
           <div class="project-head">
-            <img src="https://raw.githubusercontent.com/Fand-labs/PowerControl/main/assets/icon.svg" alt="" width="44" height="44">
+            <img src="../assets/projects/powercontrol.png" alt="" width="44" height="44">
             <div>
               <h3 id="powercontrol-title">PowerControl</h3>
               <p class="kind">Alternador de perfil de energia da CPU</p>
             </div>
           </div>
-          <p>Alterna entre modos de economia e alto desempenho de CPU pela bandeja do sistema. Restaura o plano original ao sair. Instancia unica, Win32 nativo.</p>
+          <p>Alterna entre modos de economia e alto desempenho de CPU pela bandeja do sistema. Restaura o plano original ao sair. Instância única, Win32 nativo.</p>
           <ul class="chips">
-            <li>Windows 10/11 x86</li><li>C &middot; Win32</li><li>Licenca MIT</li><li>v1.0.0</li>
+            <li>Windows 10/11 x86</li><li>C &middot; Win32</li><li>Licença MIT</li><li>v1.0.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/Fand-labs/PowerControl">GitHub</a>
             <a href="https://github.com/Fand-labs/PowerControl/releases/latest">Baixar</a>
+            <a href="https://github.com/Fand-labs/PowerControl">GitHub</a>
           </div>
         </article>
 
-        <article class="project" aria-labelledby="netspeedmonitor-title">
+        <article class="project" id="netspeedmonitor" aria-labelledby="netspeedmonitor-title">
           <div class="project-head">
-            <img src="https://raw.githubusercontent.com/Fand-labs/NetSpeedMonitor/main/src/resources/netspeed.svg" alt="" width="44" height="44">
+            <img src="../assets/projects/netspeedmonitor.png" alt="" width="44" height="44">
             <div>
               <h3 id="netspeedmonitor-title">Net Speed Monitor</h3>
               <p class="kind">Overlay de velocidade de rede em tempo real</p>
             </div>
           </div>
-          <p>Overlay de velocidade de rede em tempo real para Windows com controles na bandeja, selecao de interface e opcao de auto-inicio.</p>
+          <p>Overlay de velocidade de rede em tempo real para Windows com controles na bandeja, seleção de interface e opção de auto-início.</p>
           <ul class="chips">
-            <li>Windows 10/11 x64</li><li>C++ &middot; CMake</li><li>Licenca MIT</li><li>v1.0.0</li>
+            <li>Windows 10/11 x64</li><li>C++ &middot; CMake</li><li>Licença MIT</li><li>v1.0.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/Fand-labs/NetSpeedMonitor">GitHub</a>
             <a href="https://github.com/Fand-labs/NetSpeedMonitor/releases/latest">Baixar</a>
+            <a href="https://github.com/Fand-labs/NetSpeedMonitor">GitHub</a>
           </div>
         </article>
       </div>
@@ -292,7 +352,7 @@
         </details>
         <details>
           <summary>Quais projetos a Fand-labs mantém?</summary>
-          <p>Os projetos públicos atuais são o RedCore, monitor de hardware AMD para Windows (CPUs Ryzen e GPUs Radeon), e o VeloCopy, utilitário de cópia e movimentação rápida de arquivos para Windows. Ambos são escritos em C# para .NET 10 e publicados no GitHub com código-fonte e releases.</p>
+          <p>Os projetos públicos atuais são o <a href="#redcore">RedCore</a>, monitor de hardware AMD para Windows (CPUs Ryzen e GPUs Radeon); o <a href="#velocopy">VeloCopy</a>, utilitário de cópia e movimentação rápida de arquivos; o <a href="#powercontrol">PowerControl</a>, alternador de modos de energia da CPU; e o <a href="#netspeedmonitor">Net Speed Monitor</a>, overlay de velocidade de rede em tempo real. Todos são open source e publicados no GitHub com código-fonte e releases.</p>
         </details>
         <details>
           <summary>O software da Fand-labs é gratuito?</summary>
@@ -300,7 +360,7 @@
         </details>
         <details>
           <summary>Onde posso baixar os aplicativos?</summary>
-          <p>Cada projeto tem uma página de download e GitHub Releases com versão portátil e instalador em zip: <a href="https://fand-labs.github.io/RedCore/pt-BR/">RedCore</a> e <a href="https://fand-labs.github.io/VeloCopy/pt-BR/">VeloCopy</a>.</p>
+          <p>Todos os downloads ficam no GitHub Releases de cada projeto: <a href="https://github.com/Fand-labs/RedCore/releases">RedCore</a>, <a href="https://github.com/Fand-labs/VeloCopy/releases">VeloCopy</a>, <a href="https://github.com/Fand-labs/PowerControl/releases">PowerControl</a> e <a href="https://github.com/Fand-labs/NetSpeedMonitor/releases">Net Speed Monitor</a>.</p>
         </details>
       </div>
     </section>
@@ -315,7 +375,7 @@
   <footer>
     <div class="wrap">
       <span>MIT © Fand-labs · laboratório independente de software open source</span>
-      <span><a href="https://fand-labs.github.io/RedCore/pt-BR/">RedCore</a> · <a href="https://fand-labs.github.io/VeloCopy/pt-BR/">VeloCopy</a> · <a href="https://github.com/Fand-labs">GitHub</a></span>
+      <span><a href="#redcore">RedCore</a> · <a href="#velocopy">VeloCopy</a> · <a href="#powercontrol">PowerControl</a> · <a href="#netspeedmonitor">Net Speed Monitor</a> · <a href="https://github.com/Fand-labs">GitHub</a></span>
     </div>
   </footer>
 </body>

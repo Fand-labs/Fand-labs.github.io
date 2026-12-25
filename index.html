@@ -128,7 +128,7 @@
         "logo": "https://fand-labs.github.io/assets/logo.svg",
         "description": "An independent open-source software lab building practical desktop applications, Windows utilities, hardware monitoring tools and developer resources.",
         "sameAs": ["https://github.com/Fand-labs"],
-        "knowsAbout": ["Windows desktop applications", "hardware monitoring", "file copy utilities", "AMD Ryzen", "AMD Radeon", "C#", ".NET"]
+        "knowsAbout": ["Windows desktop applications", "hardware monitoring", "file copy utilities", "AMD Ryzen", "AMD Radeon", "CPU power management", "network monitoring", "C#", ".NET", "C", "C++"]
       },
       {
         "@type": "WebSite",
@@ -150,7 +150,8 @@
               "name": "RedCore",
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Windows 10, Windows 11",
-              "url": "https://fand-labs.github.io/RedCore/",
+              "url": "https://github.com/Fand-labs/RedCore",
+              "downloadUrl": "https://github.com/Fand-labs/RedCore/releases/latest",
               "description": "AMD hardware monitoring software for Windows: real per-core Ryzen clock speeds, Radeon GPU hotspot and memory temperatures, fan RPM and RAM details.",
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             }
@@ -163,8 +164,37 @@
               "name": "VeloCopy",
               "applicationCategory": "UtilitiesApplication",
               "operatingSystem": "Windows 10, Windows 11",
-              "url": "https://fand-labs.github.io/VeloCopy/",
+              "url": "https://github.com/Fand-labs/VeloCopy",
+              "downloadUrl": "https://github.com/Fand-labs/VeloCopy/releases/latest",
               "description": "Windows file copy and transfer utility: direct I/O without system cache, parallel SSD to HDD transfers, copy queue, Explorer context menu, optional xxHash64 verification and a command line mode.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "PowerControl",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Windows 10, Windows 11",
+              "url": "https://github.com/Fand-labs/PowerControl",
+              "downloadUrl": "https://github.com/Fand-labs/PowerControl/releases/latest",
+              "description": "Windows tray utility to switch between minimum power and maximum performance CPU modes, and to restore the original power plan on exit.",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Net Speed Monitor",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Windows 10, Windows 11",
+              "url": "https://github.com/Fand-labs/NetSpeedMonitor",
+              "downloadUrl": "https://github.com/Fand-labs/NetSpeedMonitor/releases/latest",
+              "description": "Windows utility that shows real-time network speed in an overlay and in the system tray, with interface selection and an auto-start option.",
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             }
           }
@@ -191,7 +221,7 @@
           {
             "@type": "Question",
             "name": "Where can I download the applications?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Each project has a download page and GitHub Releases with a portable zip and an installer zip: https://fand-labs.github.io/RedCore/ and https://fand-labs.github.io/VeloCopy/." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Every download is on GitHub Releases in the project repository: https://github.com/Fand-labs/RedCore/releases, https://github.com/Fand-labs/VeloCopy/releases, https://github.com/Fand-labs/PowerControl/releases and https://github.com/Fand-labs/NetSpeedMonitor/releases." }
           }
         ]
       }
@@ -219,18 +249,18 @@
         </div>
       </div>
       <div class="hero-art">
-        <img class="mark" src="assets/logo.svg" alt="Fand-labs logo: a graphite rounded square with a red-to-yellow gradient pulse" width="360" height="360">
+        <img class="mark" src="assets/logo.svg" alt="Fand-labs logo: a graphite rounded square with a red, orange and yellow F monogram and connected nodes" width="360" height="360">
         <p>Independent · Open source · MIT</p>
       </div>
     </header>
 
     <section id="projects" aria-labelledby="projects-title">
       <h2 class="section-title" id="projects-title">Projects</h2>
-      <p class="section-sub">Free tools for Windows, built in the open. Each project has its own site, documentation, source code and release packages.</p>
+      <p class="section-sub">Free tools for Windows, built in the open. Every project is documented in its README and ships source code and release packages on GitHub.</p>
       <div class="projects">
-        <article class="project" aria-labelledby="redcore-title">
+        <article class="project" id="redcore" aria-labelledby="redcore-title">
           <div class="project-head">
-            <img src="https://fand-labs.github.io/RedCore/assets/icon.png" alt="" width="44" height="44">
+            <img src="assets/projects/redcore.png" alt="" width="44" height="44">
             <div>
               <h3 id="redcore-title">RedCore</h3>
               <p class="kind">AMD hardware monitoring for Windows</p>
@@ -241,15 +271,14 @@
             <li>Windows 10/11 x64</li><li>C# · .NET 10 · WPF</li><li>MIT license</li><li>v2.1.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://fand-labs.github.io/RedCore/">Project site</a>
             <a href="https://github.com/Fand-labs/RedCore/releases/latest">Download</a>
             <a href="https://github.com/Fand-labs/RedCore">GitHub</a>
           </div>
         </article>
 
-        <article class="project" aria-labelledby="velocopy-title">
+        <article class="project" id="velocopy" aria-labelledby="velocopy-title">
           <div class="project-head">
-            <img src="https://fand-labs.github.io/VeloCopy/assets/icon.png" alt="" width="44" height="44">
+            <img src="assets/projects/velocopy.png" alt="" width="44" height="44">
             <div>
               <h3 id="velocopy-title">VeloCopy</h3>
               <p class="kind">Windows file copy and transfer utility</p>
@@ -260,15 +289,14 @@
             <li>Windows 10/11 x64</li><li>C# · .NET 10 · WinForms</li><li>MIT license</li><li>v0.2.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://fand-labs.github.io/VeloCopy/">Project site</a>
             <a href="https://github.com/Fand-labs/VeloCopy/releases/latest">Download</a>
             <a href="https://github.com/Fand-labs/VeloCopy">GitHub</a>
           </div>
         </article>
 
-        <article class="project" aria-labelledby="powercontrol-title">
+        <article class="project" id="powercontrol" aria-labelledby="powercontrol-title">
           <div class="project-head">
-            <img src="https://raw.githubusercontent.com/Fand-labs/PowerControl/main/assets/icon.svg" alt="" width="44" height="44">
+            <img src="assets/projects/powercontrol.png" alt="" width="44" height="44">
             <div>
               <h3 id="powercontrol-title">PowerControl</h3>
               <p class="kind">Windows CPU power profile switcher</p>
@@ -279,14 +307,14 @@
             <li>Windows 10/11 x86</li><li>C &middot; Win32</li><li>MIT license</li><li>v1.0.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/Fand-labs/PowerControl">GitHub</a>
             <a href="https://github.com/Fand-labs/PowerControl/releases/latest">Download</a>
+            <a href="https://github.com/Fand-labs/PowerControl">GitHub</a>
           </div>
         </article>
 
-        <article class="project" aria-labelledby="netspeedmonitor-title">
+        <article class="project" id="netspeedmonitor" aria-labelledby="netspeedmonitor-title">
           <div class="project-head">
-            <img src="https://raw.githubusercontent.com/Fand-labs/NetSpeedMonitor/main/src/resources/netspeed.svg" alt="" width="44" height="44">
+            <img src="assets/projects/netspeedmonitor.png" alt="" width="44" height="44">
             <div>
               <h3 id="netspeedmonitor-title">Net Speed Monitor</h3>
               <p class="kind">Real-time network speed overlay</p>
@@ -297,8 +325,8 @@
             <li>Windows 10/11 x64</li><li>C++ &middot; CMake</li><li>MIT license</li><li>v1.0.0</li>
           </ul>
           <div class="project-links">
-            <a href="https://github.com/Fand-labs/NetSpeedMonitor">GitHub</a>
             <a href="https://github.com/Fand-labs/NetSpeedMonitor/releases/latest">Download</a>
+            <a href="https://github.com/Fand-labs/NetSpeedMonitor">GitHub</a>
           </div>
         </article>
       </div>
@@ -333,7 +361,7 @@
         </details>
         <details>
           <summary>Where can I download the applications?</summary>
-          <p>Each project has a download page and GitHub Releases with a portable zip and an installer zip: <a href="https://fand-labs.github.io/RedCore/">RedCore</a> and <a href="https://fand-labs.github.io/VeloCopy/">VeloCopy</a>.</p>
+          <p>Every download is on GitHub Releases in the project repository: <a href="https://github.com/Fand-labs/RedCore/releases">RedCore</a>, <a href="https://github.com/Fand-labs/VeloCopy/releases">VeloCopy</a>, <a href="https://github.com/Fand-labs/PowerControl/releases">PowerControl</a> and <a href="https://github.com/Fand-labs/NetSpeedMonitor/releases">Net Speed Monitor</a>.</p>
         </details>
       </div>
     </section>
@@ -348,7 +376,7 @@
   <footer>
     <div class="wrap">
       <span>MIT © Fand-labs · independent open-source software lab</span>
-      <span><a href="https://fand-labs.github.io/RedCore/">RedCore</a> · <a href="https://fand-labs.github.io/VeloCopy/">VeloCopy</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/Fand-labs">GitHub</a></span>
+      <span><a href="#redcore">RedCore</a> · <a href="#velocopy">VeloCopy</a> · <a href="#powercontrol">PowerControl</a> · <a href="#netspeedmonitor">Net Speed Monitor</a> · <a href="llms.txt">llms.txt</a> · <a href="https://github.com/Fand-labs">GitHub</a></span>
     </div>
   </footer>
 </body>
