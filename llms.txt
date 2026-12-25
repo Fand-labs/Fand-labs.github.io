@@ -1,0 +1,20 @@
+# Fand-labs
+
+> Fand-labs is an independent open-source software lab building practical desktop applications, Windows utilities, hardware monitoring tools and developer resources. All projects are free software under the MIT license.
+
+## Projects
+
+- [RedCore](https://fand-labs.github.io/RedCore/): AMD hardware monitoring software for Windows 10/11. AMD Ryzen per-core real frequency and effective clock (MSR APERF/MPERF via PawnIO, PDH fallback), AMD Radeon GPU core/hotspot/memory temperatures, clocks, power, VRAM, animated fans, and a dedicated RAM tab. Source: https://github.com/Fand-labs/RedCore (C# / .NET 10 / WPF, MIT).
+- [VeloCopy](https://fand-labs.github.io/VeloCopy/): Windows file copy and transfer utility. Direct I/O without system cache, parallel read/write pipeline for SSD to HDD transfers, transfer queue, Explorer context menu, optional xxHash64 integrity verification, and CLI mode. Source: https://github.com/Fand-labs/VeloCopy (C# / .NET 10 / WinForms, MIT).
+
+## About the lab
+
+- Independent, open source, actively developed.
+- Features are documented only when implemented and verified; known limits are listed in each README.
+- GitHub: https://github.com/Fand-labs
+- Portuguese site: https://fand-labs.github.io/pt-BR/
+
+## Optional
+
+- [RedCore llms.txt](https://fand-labs.github.io/RedCore/llms.txt)
+- [VeloCopy llms.txt](https://fand-labs.github.io/VeloCopy/llms.txt)
